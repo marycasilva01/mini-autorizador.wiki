@@ -22,9 +22,11 @@ Solução:
 Com essas mudanças teremos um sistema de fácil manutenção e alto testável.
 
 2. Descreva quais são as principais limitações ao se adotar servidores de aplicação em uma arquitetura orientada a microsserviços. 
+
     • Necessidade de múltiplos servidores, devido a necessidade de cada microserviço ser executado em instância diferente.
 
 3. Atualmente, diversas aplicações escritas em Java estão deixando de serem desenvolvidas para rodarem em servidores (JBoss, Tomcat), adotando ferramentas que disponibilizam um servidor embutido na própria ferramenta. Quais são os principais desafios ao se tomar uma decisão dessas? Justifique sua resposta.
+
     • As configurações de servidor de aplicação passam a ser individuais, sendo necessário para cada aplicação configurar logs, monitoramentos, segurança e atualizações.
 
 
