@@ -12,8 +12,8 @@ Apresente observações/problemas sobre essa solução.
 Comente qual(is) a(s) sua(s) estratégia(s) para melhorar este sistema em termos de qualidade e manutenção. Justifique suas decisões.
 
 Solução:
-    • Remova toda a lógica de negocio da camada de controller e mover para as classes de domínios da aplicação.
-    • Remover todas as referências de persistência das classes de domínio da aplicação, migrando para uma camada de persistência.
+    • Remover toda a lógica de negócio da camada de controller e mover para as classes de domínios da aplicação.
+    • Remover todas as referências de persistência das classes de domínio, migrando para uma camada de persistência.
     • Criar DTOs para transferir para transferir dados de uma camada para outra.
     • Os repositores ficarão responsáveis somente por persistir as entidades e consultas.
     • Criar testes unitários para validar a funcionalidade das classes de domínio que foram criadas
